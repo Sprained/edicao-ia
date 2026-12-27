@@ -1,0 +1,17 @@
+# Mídia e projetos locais (nunca versionar vídeos)
+projetos/
+backups/
+backup_config.json
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node / Remotion
+node_modules/
+remotion/out/
+remotion/build/
+
+# Sistema
+.DS_Store

@@ -1,0 +1,9 @@
+[project]
+name = "edicao-pipeline"
+version = "0.1.0"
+description = "Pipeline de edição assistida por IA (FFmpeg, Whisper e OpenTimelineIO)"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "faster-whisper>=1.1.0",
+    "opentimelineio>=0.17.0",
+]
